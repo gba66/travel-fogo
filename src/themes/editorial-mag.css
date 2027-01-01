@@ -1,20 +1,58 @@
-/* Theme pack A · editorial-mag — magazine-style destination guide.
- * L1 raw tokens ONLY here; components never import this file directly. */
+/* Theme pack A · editorial-mag — FOGO EDITION (L1 raw values).
+ *
+ * Visual grammar adapted from the "Stepi_128_CMS" reference template in
+ * templates/_reference-scrape/gallery/index.html: palette, type pairing,
+ * proportion and card rhythm only. No source HTML, CSS, copy, brand words,
+ * logos or photography from the reference are carried over.
+ *
+ * Text/background pairs are chosen for WCAG AA (4.5:1 body, 3:1 large/UI);
+ * fact status colours always appear with a text label. */
 
-/* Activated by data-theme on <html> (set from theme.config in BaseLayout). */
 html[data-theme='editorial-mag'] {
-  --c-bg: #fbf9f4;
-  --c-surface: #f1ede3;
-  --c-sunken: #e6e0d2;
-  --c-ink: #23201a;
-  --c-ink-muted: #6b6557;
-  --c-ink-inverse: #fbf9f4;
-  --c-accent: #9a3b26;
-  --c-accent-contrast: #fbf9f4;
-  --c-accent-soft: rgba(154, 59, 38, 0.12);
-  --c-border: #d9d1bf;
-  --c-focus: #b3700f;
-  --f-display: 'Iowan Old Style', Georgia, serif;
-  --f-body: 'Public Sans', system-ui, sans-serif;
-  --r-card: 4px;
+  color-scheme: light;
+
+  --c-bg: #f8f3f2;
+  --c-surface: #eee4e1;
+  --c-sunken: #e3d5d0;
+  --c-dark: #0e0e0e;
+  --c-ink-on-dark: #ffffff;
+  --c-ink-on-dark-muted: #cfd3d8;
+
+  --c-ink: #1a1716;
+  --c-ink-muted: #58504d;
+  --c-ink-inverse: #ffffff;
+
+  --c-accent: #c43e1c;
+  --c-accent-deep: #0e0e0e;
+  --c-accent-contrast: #ffffff;
+  --c-accent-soft: rgba(250, 103, 65, 0.14);
+  --c-plum: #0e0e0e;
+  --c-plum-soft: rgba(250, 103, 65, 0.14);
+  --c-gold: #c43e1c;
+  --c-gold-bright: #cfd3d8;
+  --c-gold-soft: rgba(250, 103, 65, 0.14);
+
+  --c-border: #dfd0cb;
+  --c-border-strong: #bca79f;
+  --c-focus: #c43e1c;
+
+  --c-status-verified: #23513c;
+  --c-status-verified-bg: #e6efe9;
+  --c-status-probable: #6a5316;
+  --c-status-probable-bg: #f3ecdc;
+  --c-status-conflicting: #842b24;
+  --c-status-conflicting-bg: #f5e4e1;
+
+  --f-display: 'Mukta', Arial, sans-serif;
+  --f-body: 'Mukta', Arial, sans-serif;
+
+  --r-card: 10px;
+  --r-frame: 20px;
+  --sh-card: none;
+  --sh-lift: 0 12px 30px -22px rgba(20, 20, 20, 0.28);
+  --sh-plate: none;
+}
+
+html[data-theme='editorial-mag'] body {
+  background-image: none;
 }
