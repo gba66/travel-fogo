@@ -11,7 +11,8 @@ import { site } from '../config/site.config';
 const SECTION_TITLE = 'Things to do';
 const CATEGORIES = ['attraction', 'tour'];
 const label = destination.name || site.name;
-const matches = entities.filter((e) => CATEGORIES.includes(e.category));
+/* entities.json is intentionally empty in this content package. */
+const matches = (entities as unknown as any[]).filter((e) => CATEGORIES.includes(e.category));
 ---
 
 <BaseLayout title={`${SECTION_TITLE} in ${label}`} description={`${SECTION_TITLE} in ${label}.`} path="/things-to-do/">

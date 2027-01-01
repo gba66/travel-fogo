@@ -61,9 +61,8 @@ interface Props {
 }
 
 const { region } = Astro.props as Props;
-const regionEntities = entities.filter(
-  (e) => 'region' in e && (e as { region?: string }).region === region.slug,
-);
+/* entities.json is intentionally empty in this content package. */
+const regionEntities = (entities as unknown as any[]).filter((e) => e.region === region.slug);
 const path = `/destinations/${region.slug}/`;
 const publishedGuides = await getCollection('guides', ({ data }) => !data.draft);
 ---

@@ -1,32 +1,73 @@
 ---
 import { site } from '../config/site.config';
 
-const navItems = [
-  { href: '/things-to-do/', label: 'Things to do' },
-  { href: '/where-to-stay/', label: 'Where to stay' },
-  { href: '/getting-here/', label: 'Getting here' },
-  { href: '/when-to-visit/', label: 'When to visit' },
+interface Props { path?: string }
+const { path = Astro.url.pathname } = Astro.props;
+const isHome = path === '/';
+const items = [
+  { href: '/things-to-do/', label: 'Sights' },
+  { href: '/where-to-stay/', label: 'Stay' },
+  { href: '/getting-here/', label: 'Arrive' },
+  { href: '/when-to-visit/', label: 'Season' },
   { href: '/guides/', label: 'Guides' },
 ];
-
-const path = Astro.url.pathname;
-const isCurrent = (href: string) => path === href || path.startsWith(href);
+const isCurrent = (href: string) => path === href || (href !== '/' && path.startsWith(href));
 ---
 
-<header class="site-header">
-  <div class="container site-header__inner">
-    <a class="site-header__brand" href="/">
-      <span class="site-header__seal" aria-hidden="true">{site.name.charAt(0).toUpperCase()}</span>
-      <span class="site-header__wordmark">{site.name}</span>
+<header class:list={['fg-header-shell', { 'fg-header-shell--home': isHome, 'fg-header-shell--inner': !isHome }]} data-fg-shell>
+  <div class="fg-header">
+    <a class="fg-brand" href="/" aria-label={`${site.name} home`}>
+      <svg viewBox="0 0 46 40" fill="none" aria-hidden="true">
+        <path d="M4 34 18.5 9l7 12 4-6L42 34H4Z" fill="#f36b42" />
+        <path d="m18.5 9 3.2 5.5-4.8 2.2L14 22l4.5-13Z" fill="#ffd2bd" />
+        <circle cx="34" cy="8" r="4.2" fill="#ffb08d" />
+      </svg>
+      <span><strong>Fogo</strong><small>Volcano field guide</small></span>
     </a>
-    <nav aria-label="Primary">
-      <ul class="site-header__nav">
-        {navItems.map((item) => (
-          <li>
-            <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>{item.label}</a>
-          </li>
-        ))}
-      </ul>
+
+    <nav class="fg-nav" aria-label="Primary">
+      {items.map((item) => (
+        <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>{item.label}</a>
+      ))}
     </nav>
+
+    <a class="fg-header-cta" href="/getting-here/">Plan the crossing</a>
+    <button class="fg-burger" type="button" data-fg-menu aria-label="Open menu" aria-expanded="false" aria-controls="fg-mobile">
+      <span></span><span></span><span></span>
+    </button>
   </div>
+
+  <nav class="fg-mobile" id="fg-mobile" data-fg-mobile aria-label="Mobile primary">
+    {items.map((item, i) => (
+      <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>
+        <b>{String(i + 1).padStart(2, '0')}</b><span>{item.label}</span><i>→</i>
+      </a>
+    ))}
+    <a class="fg-mobile__cta" href="/getting-here/">Plan the crossing</a>
+  </nav>
 </header>
+
+<script>
+  const shell = document.querySelector<HTMLElement>('[data-fg-shell]');
+  const burger = document.querySelector<HTMLButtonElement>('[data-fg-menu]');
+  const mobile = document.querySelector<HTMLElement>('[data-fg-mobile]');
+  if (shell) {
+    const sync = () => shell.classList.toggle('is-scrolled', scrollY > 24);
+    sync();
+    addEventListener('scroll', sync, { passive: true });
+    addEventListener('resize', sync);
+    addEventListener('load', sync);
+    addEventListener('pageshow', sync);
+    document.addEventListener('scroll', sync, { passive: true, capture: true });
+  }
+  if (burger && mobile) {
+    const setOpen = (open: boolean) => {
+      shell?.classList.toggle('is-menu-open', open);
+      burger.setAttribute('aria-expanded', String(open));
+      burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    };
+    burger.addEventListener('click', () => setOpen(burger.getAttribute('aria-expanded') !== 'true'));
+    mobile.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
+    document.addEventListener('keydown', (e) => e.key === 'Escape' && setOpen(false));
+  }
+</script>

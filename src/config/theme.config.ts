@@ -27,6 +27,6 @@ export const theme: ThemeConfig = {
     hero: 'editorial',
     cardStyle: 'a',
     // Empty => archetype-driven order (lib/sections.ts). Fill to override per site.
-    sectionOrder: [],
+    sectionOrder: ['answer', 'quick-facts', 'destination', 'stay', 'featured', 'latest'],
   },
 };
