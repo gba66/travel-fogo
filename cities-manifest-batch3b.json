@@ -1,0 +1,7 @@
+[
+  { "slug": "borjomi", "archetype": "town-region", "brand_name": "Borjomi Travel Guide", "tagline": "Georgia's spa valley and national park, source-checked", "primary_lang": "en", "seed_notes": "批次B（冷门长尾铺量）。格鲁吉亚国家公园 + 温泉小镇。风险前置：补一手源——抓格鲁吉亚国家旅游局（GNTA）+ Borjomi-Kharagauli 公园官网；门票/时段无官方价留空。注意区分 Borjomi-Kharagauli 国家公园与 Borjomi 镇本身。" },
+  { "slug": "goris", "archetype": "town-region", "brand_name": "Goris Travel Guide", "tagline": "Armenia's Tatev gateway town, dated and sourced", "primary_lang": "en", "seed_notes": "批次B（冷门长尾铺量）。亚美尼亚南部交通枢纽（塔特夫缆车门户）。风险前置：补一手源——抓亚美尼亚官方旅游页 + 塔特夫修道院/缆车官网（防旧票价混入）；缆车票价只采官方/运营方公开价。" },
+  { "slug": "fogo", "archetype": "island", "brand_name": "Fogo Island Guide", "tagline": "Cape Verde's volcanic island, honestly checked", "primary_lang": "en", "seed_notes": "批次B（冷门长尾铺量）。佛得角火山岛，典型长尾蓝海。风险前置：补一手源——抓佛得角官方旅游局 + 火山自然公园页，确认 2014 喷发后徒步开放口径；无实证班次票价留空。archetype=island 补稀缺位。" },
+  { "slug": "panjakent", "archetype": "town-region", "brand_name": "Panjakent Travel Guide", "tagline": "Tajikistan's Silk Road town and Sarazm, live-checked", "primary_lang": "en", "seed_notes": "批次B（冷门长尾铺量）。塔吉克斯坦古丝路小城（萨拉兹姆遗址）。风险前置：UNESCO 实查 Sarazm 遗产编号与年份（严禁盲记）+ 官方旅游门户补源；无实证票价留空。" },
+  { "slug": "turkistan", "archetype": "town-region", "brand_name": "Turkistan Travel Guide", "tagline": "Kazakhstan's Yasawi shrine city, live-checked", "primary_lang": "en", "seed_notes": "批次B（冷门长尾铺量）。哈萨克斯坦世界遗产城。风险前置：UNESCO 实查亚萨维陵墓（Mausoleum of Khoja Ahmed Yasawi）编号与年份 + 官方门户补源；无实证票价留空。" }
+]
