@@ -1,24 +1,39 @@
 {
-  "_note": "Destination overview. Fill per derived site; empty strings render placeholder blocks on the home page. `utility` powers the Destination Utility widget — leave null to hide. `hero_image` follows the IMAGE CONTRACT (see README): null renders a text hero; when present it is ALSO the og:image source (hero/OG same-source rule).",
-  "name": "",
-  "slug": "",
-  "country": "",
-  "summary": "",
-  "answer_first": "",
+  "_note": "Destination overview. All facts verified 2027-01-01 against three official sources: visit-caboverde.com (Cabo Verde national tourism site, Fogo island page), fogo.cv (island portal, Parque Natural do Fogo page) and unesco.org MAB (Fogo Biosphere Reserve - a BIOSPHERE RESERVE, not a World Heritage Site). Park fees, guide tariffs and flight/ferry schedules NOT claimed - see volatile_facts._note. hero_image null = text hero.",
+  "name": "Fogo",
+  "slug": "fogo",
+  "country": "Cabo Verde",
+  "summary": "Fogo is the Cabo Verde island built around a single active volcano: a 2,829 m cone rising out of the Atlantic, a caldera plateau farmed on volcanic ash, wine and cheese made inside the crater, and a capital of pastel colonial streets. This guide tracks what the national tourism site, the island portal and the UNESCO biosphere listing publish, check date included.",
+  "answer_first": "Fogo is the youngest and only volcanically active island in the south of the Cabo Verde archipelago - 476 km² of volcanic land rising to Pico do Fogo at 2,829 m. Its high ground is protected: the Parque Natural do Fogo was created in 2003 and covers 8,469 hectares across three municipalities, from 1,500 m on the eastern slope and 1,800 m on the western one. The caldera plateau of Chã das Caldeiras sits inside it, and the trail to its heart can take up to 6 hours and must be accompanied by a local mountain guide. UNESCO named the island and its surrounding marine space a Biosphere Reserve in 2020: 102,142 hectares in total.",
   "hero_image": null,
-  "coordinates": null,
-  "at_a_glance": [],
-  "quick_facts": [],
-  "vibe": null,
-  "skip_if": "",
-  "regions": [],
-  "utility": null,
-  "_shape": {
-    "hero_image": "{ src, width, height, focal_point, alt, credit, license, origin } — focal_point is an object-position string like '50% 35%'",
-    "coordinates": "{ lat, lng } | null",
-    "at_a_glance": "[{ label, value, as_of? }] — 3-4 hard-number capsules for the mobile decision strip; empty array hides the slot",
-    "quick_facts": "[{ key, label, value, lat?, lng? }] — entity-disambiguation block (second screen). key ∈ area|coordinates|region|gateway|timezone|currency|language|best_window; entries with empty value are not rendered; coordinates entries may carry numeric lat/lng for schema.org geo. Double-written into the home TouristDestination JSON-LD (additionalProperty/geo/containedInPlace)",
-    "vibe": "{ crowd_level: low|moderate|high, heat_or_rain_risk: low|moderate|high, pace: slow|balanced|packed } | null",
-    "skip_if": "editorial honesty slot: who this destination is NOT for — string, optional, never auto-generated"
-  }
+  "coordinates": { "lat": 14.9086, "lng": -24.6676 },
+  "at_a_glance": [
+    { "label": "Pico do Fogo", "value": "2,829 m above sea level", "as_of": "2027-01-01" },
+    { "label": "Island area", "value": "476 km²" },
+    { "label": "Natural park", "value": "8,469 ha, created 2003" },
+    { "label": "UNESCO biosphere", "value": "2020, 102,142 ha" }
+  ],
+  "quick_facts": [
+    { "key": "region", "value": "Fogo island, Cabo Verde archipelago, in the Atlantic west of Senegal - a single great volcano rising from about 4,000 m depth", "label": "Region" },
+    { "key": "area", "value": "476 km² of island; the natural park takes 8,469 ha across the three municipalities of Santa Catarina (50%), Mosteiros (28%) and São Filipe (22%)", "label": "The shape of it" },
+    { "key": "coordinates", "value": "14.9086° N, 24.6676° W", "label": "Coordinates", "lat": 14.9086, "lng": -24.6676 },
+    { "key": "gateway", "value": "São Filipe, the island capital and the main town; the tourism site also names Mosteiros and Achada Furna", "label": "Towns" },
+    { "key": "language", "value": "Portuguese", "label": "Language" },
+    { "key": "currency", "value": "Cape Verdean escudo (CVE)", "label": "Currency" }
+  ],
+  "vibe": { "crowd_level": "low", "heat_or_rain_risk": "moderate", "pace": "slow" },
+  "skip_if": "Skip Fogo if your ideal Cabo Verde is a beach resort with nothing else to think about - the sand here is a handful of named beaches beside a working volcano, and the volcano is the point. Skip it too if you expect to walk up Pico do Fogo on your own terms: the tourism site states the Chã das Caldeiras trail can take up to 6 hours and must be accompanied by a local mountain guide.",
+  "regions": [
+    {
+      "slug": "cha-das-caldeiras",
+      "name": "Chã das Caldeiras and the volcano",
+      "summary": "The caldera plateau nine kilometres across, its four settlements - Bangaeira, Portela, Boca Fonte and Cova Tina - and the 2,829 m cone above them. Wine, coffee, cheese and sweet-potato puddings come off this ash; the 2014 lava flow is now part of the walk."
+    },
+    {
+      "slug": "sao-filipe-and-the-coast",
+      "name": "São Filipe, Mosteiros and the coast",
+      "summary": "The island capital with its colonial streets, the Matrix Church, Memory House and municipal museum; Mosteiros on the north coast with its lighthouse and coffee museum; and the beaches the tourism site lists at Fonte Bila, Vale dos Cavaleiros and Ponta da Salina."
+    }
+  ],
+  "utility": null
 }

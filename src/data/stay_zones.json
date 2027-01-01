@@ -1,4 +1,41 @@
 {
-  "_note": "Stay decision layer 1: compare zones BEFORE individual properties (distance, transport, tradeoffs). Empty `zones` hides the whole layer — no fake comparisons. Every zone carries a fact status + source (images, if any, follow the IMAGE CONTRACT).",
-  "zones": []
+  "_note": "Stay decision layer 1: compare zones BEFORE individual properties (distance, transport, tradeoffs). Zone claims kept to what the official pages support: São Filipe as capital with hotels, guesthouses and apartments listed island-wide; the caldera settlements of Bangaeira, Portela, Boca Fonte and Cova Tina living partly from tourism services; Mosteiros and Achada Furna named as the other important towns. No individual properties listed - no merchant clues, no invented hotels.",
+  "zones": [
+    {
+      "id": "sao-filipe-capital",
+      "name": "São Filipe (island capital)",
+      "summary": "The colonial capital on the west coast: the Matrix Church, the Memory House and the municipal museum, the Home of Baldeiras, two of the three beaches the tourism site lists (Fonte Bila and Vale dos Cavaleiros), and the widest choice of hotels, guesthouses and apartments on the island.",
+      "distance_to_center": "You are in it",
+      "transport": "On foot in town; taxis, buses and rental cars or motorcycles for the rest of the island",
+      "best_for": "Travellers who want a restaurant-and-museum base and a day-trip approach to the volcano",
+      "tradeoffs": "The volcano visit starts with a road transfer up to the caldera, and any guided trail has to be arranged beforehand",
+      "status": "verified",
+      "source_url": "https://visit-caboverde.com/en/islands/fogo-island",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "cha-das-caldeiras",
+      "name": "Chã das Caldeiras (inside the caldera)",
+      "summary": "The plateau nine kilometres wide at the base of Pico do Fogo, with its four settlements - Bangaeira, Portela, Boca Fonte and Cova Tina - where around 1,010 residents lived before the 2014 eruption and where farming, livestock and tourism services pay the bills.",
+      "distance_to_center": "Up on the volcano, roughly an hour of road above the coast",
+      "transport": "Road transfer from São Filipe; on foot or with a local guide for the trails themselves",
+      "best_for": "Wine and lava landscapes at the door, and early starts on the Pico do Fogo trail",
+      "tradeoffs": "Eating and services are limited to the settlements, the 2014 lava flow is part of the view, and the tourism site states the trail must be walked with a local mountain guide",
+      "status": "verified",
+      "source_url": "http://fogo.cv/index.php/2017-11-01-14-36-59/parque-natural-do-fogo",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "mosteiros-and-north",
+      "name": "Mosteiros and the north",
+      "summary": "Mosteiros on the north coast with its lighthouse and coffee museum, Achada Furna above it, and the Monte Velha forest perimeter from 1,000 m up - the green side of the island and the northern entrance to the park's high ground.",
+      "distance_to_center": "Across the island from the capital, on the north and north-east coast",
+      "transport": "Rental car, taxi or the island bus network; some trails start from here",
+      "best_for": "Coffee-country quiet, coastal lighthouse walks and a base for the northern park trails",
+      "tradeoffs": "Thinner lodging and dining than the capital, and every crossing of the island costs time on mountain roads",
+      "status": "verified",
+      "source_url": "https://visit-caboverde.com/en/islands/fogo-island",
+      "checked_on": "2027-01-01"
+    }
+  ]
 }
